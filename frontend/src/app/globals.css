@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 240 10% 3.5%;
+  --foreground: 0 0% 96%;
+  --card: 240 6% 8%;
+  --muted: 240 4% 64%;
+  --border: 240 5% 16%;
+  --primary: 270 100% 64%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+  min-height: 100vh;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(900px 420px at 10% -10%, rgba(153, 69, 255, 0.16), transparent 60%),
+    radial-gradient(700px 380px at 100% 0%, rgba(20, 241, 149, 0.08), transparent 55%);
+}

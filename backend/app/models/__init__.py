@@ -1,0 +1,45 @@
+"""ORM exports. Importing this module registers every table on Base.metadata."""
+
+from app.models.base import Base
+from app.models.entities import (
+    AiAnalysis,
+    ApplicationSetting,
+    Asset,
+    AuditLog,
+    BacktestResult,
+    BotExecutionLog,
+    MarketSnapshot,
+    OhlcvCandle,
+    Order,
+    PaperBalance,
+    PortfolioBalance,
+    PortfolioSnapshot,
+    Position,
+    RiskEvent,
+    StrategyConfiguration,
+    TechnicalIndicator,
+    Trade,
+    TradingSignal,
+)
+
+__all__ = [
+    "AiAnalysis",
+    "ApplicationSetting",
+    "Asset",
+    "AuditLog",
+    "BacktestResult",
+    "Base",
+    "BotExecutionLog",
+    "MarketSnapshot",
+    "OhlcvCandle",
+    "Order",
+    "PaperBalance",
+    "PortfolioBalance",
+    "PortfolioSnapshot",
+    "Position",
+    "RiskEvent",
+    "StrategyConfiguration",
+    "TechnicalIndicator",
+    "Trade",
+    "TradingSignal",
+]
